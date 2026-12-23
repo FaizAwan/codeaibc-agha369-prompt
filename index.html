@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechAgha.com — 10s Google Flow Video Prompt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="head">
+    <h1>TechAgha.com <span>— 10-second Google Flow prompt</span></h1>
+    <p>Edit the character line below with your exact character-sheet details, then copy the final prompt into Google Flow (Veo, 10s, 16:9).</p>
+  </header>
+
+  <section class="panel">
+    <label for="charInput">Character line (from your character sheet)</label>
+    <textarea id="charInput" rows="3">A confident South Asian man in his mid-30s, short groomed beard, wearing a tailored navy two-piece suit with a light blue shirt, no tie, clean corporate look, friendly authority.</textarea>
+    <p class="hint">Replace this with your exact character-sheet description so Flow keeps the same face across shots.</p>
+  </section>
+
+  <section class="panel prompt-panel">
+    <div class="panel-bar">
+      <h2>Final prompt</h2>
+      <button id="copyBtn" type="button">Copy prompt</button>
+    </div>
+    <pre id="promptOut" aria-label="Generated Google Flow prompt"></pre>
+  </section>
+
+  <section class="panel">
+    <h2>Voice note</h2>
+    <p>No audio file came through in this chat, so I could not analyze your voice sample. Flow applies your saved voice when you attach the sample in the speech settings; the dialogue below is written for a calm, confident male professional read at a natural pace (fits comfortably in 8 seconds at ~150 wpm).</p>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

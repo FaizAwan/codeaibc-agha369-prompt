@@ -1,2 +1,5 @@
-# codeaibc-agha369-prompt
-prompt by Muhammad Masna
+# prompt
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/prompt/
